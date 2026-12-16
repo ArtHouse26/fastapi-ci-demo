@@ -1,5 +1,7 @@
 # fastapi-ci-demo
 
+[![CI](https://github.com/ArtHouse26/fastapi-ci-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/ArtHouse26/fastapi-ci-demo/actions/workflows/ci.yml)
+
 Простой сервер на FastAPI с автоматической проверкой кода в GitHub Actions.
 
 ## Запуск
